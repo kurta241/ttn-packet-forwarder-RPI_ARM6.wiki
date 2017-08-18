@@ -36,7 +36,7 @@ to add path immediately, execute on shell prompt:
 
     ubuntu@ip:~$ export PATH=$PATH:/usr/local/go/bin
 
-##### Test the Go installation
+##### Test the Go installation (optional)
 ###### Create a workspace
 
     ubuntu@ip:~$ mkdir go
